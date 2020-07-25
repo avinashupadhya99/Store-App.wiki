@@ -1,7 +1,7 @@
 # Database Schema for the Store App
 
 ## Relational Model
-![Relational Model](https://drive.google.com/file/d/1tbpBgNTwTdrPm0SDjTjIclgnUSywkdqG/view?usp=sharing)
+![Relational Model](https://github.com/avinashupadhya99/Store-App/blob/master/wiki-resources/Relational_Model.jpg)
 
 ## ER Diagram
-![ER Diagram](https://drive.google.com/file/d/13pI4XxXJI0ZBrZojGuhycpqeNYw_Fps0/view?usp=sharing)
+![ER Diagram](https://github.com/avinashupadhya99/Store-App/blob/master/wiki-resources/Relational_Model.jpg)
